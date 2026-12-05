@@ -1,0 +1,37 @@
+{
+  "name": "MedAttend — Medical Student Attendance & Planner",
+  "short_name": "MedAttend",
+  "description": "Offline-first personal attendance tracker, bunk calculator, clinical logbook, and study planner for medical students.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}{
+  "name": "MedAttend — Medical Student Attendance & Planner",
+  "short_name": "MedAttend",
+  "description": "Offline-first personal attendance tracker, bunk calculator, clinical logbook, and study planner for medical students.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
